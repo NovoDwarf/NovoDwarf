@@ -94,7 +94,7 @@
       <td>BF (Discord server) community infrastructure combining backend services, Discord and Telegram bots, and a web dashboard.</td>
     </tr>
     <tr>
-      <td><a href="https://github.com/NovoDwarf/TestPolygon/tree/master/SmartHome"><b>BF</b></a> (private)</td>
+      <td><a href="https://github.com/NovoDwarf/TestPolygon/tree/master/SmartHome"><b>SmartHome</b></a></td>
       <td>SmartHome is a .NET solution for controlling Home Assistant devices through a host application, bot integrations, shared services, and a MAUI client.</td>
     </tr>
     <tr>
