@@ -65,11 +65,11 @@
       <td>A modular framework for procedural generation and node-based computational workflows.</td>
     </tr>
     <tr>
-      <td><a href="https://github.com/NovoDwarf/TaskManager"><b>TaskManager</b></a></td>
+      <td><a href="https://github.com/NovoDwarf/TestPolygon/TaskManager"><b>TaskManager</b></a></td>
       <td>An empty repository.</td>
     </tr>
     <tr>
-      <td><a href="https://github.com/NovoDwarf/Volt"><b>Volt</b></a></td>
+      <td><a href="https://github.com/NovoDwarf/TestPolygon/Volt"><b>Volt</b></a></td>
       <td>An educational microservices marketplace project built with .NET and Aspire.</td>
     </tr>
     <tr>
