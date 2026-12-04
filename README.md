@@ -90,8 +90,12 @@
   </thead>
   <tbody>
     <tr>
-      <td><a href="https://github.com/NovoDwarf/BF"><b>BF</b></a> (private)</td>
-      <td>Discord community infrastructure combining backend services, Discord and Telegram bots, and a web dashboard.</td>
+      <td><a href="https://github.com/NovoDwarf/TestPolygon/tree/master/BF"><b>BF</b></a> (private)</td>
+      <td>BF (Discord server) community infrastructure combining backend services, Discord and Telegram bots, and a web dashboard.</td>
+    </tr>
+    <tr>
+      <td><a href="https://github.com/NovoDwarf/TestPolygon/tree/master/SmartHome"><b>BF</b></a> (private)</td>
+      <td>SmartHome is a .NET solution for controlling Home Assistant devices through a host application, bot integrations, shared services, and a MAUI client.</td>
     </tr>
     <tr>
       <td><a href="https://github.com/NovoDwarf/NovoDwarf.Projects"><b>NovoDwarf.Projects</b></a></td>
